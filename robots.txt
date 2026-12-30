@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://squatier.github.io/sitemap.xml
